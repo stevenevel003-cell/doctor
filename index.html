@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Doc AI – Nutrition, Calorie &amp; Health Intelligence</title>
+    <meta name="description" content="Scan meals for instant calorie and macro tracking, analyze symptoms with AI vision, and get personalized nutrition insights with Doc AI.">
+    <meta name="robots" content="index, follow">
+    <link id="canonical-link" rel="canonical" href="/">
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Doc AI">
+    <meta property="og:title" content="Doc AI – Nutrition, Calorie &amp; Health Intelligence">
+    <meta property="og:description" content="Scan meals for instant calorie and macro tracking, analyze symptoms with AI vision, and get personalized nutrition insights with Doc AI.">
+    <meta property="og:image" content="/og-image.jpg">
+    <meta property="og:image:alt" content="Doc AI Nutrition and Health Intelligence visual preview">
+    <meta id="og-url-meta" property="og:url" content="/">
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Doc AI – Nutrition, Calorie &amp; Health Intelligence">
+    <meta name="twitter:description" content="Scan meals for instant calorie and macro tracking, analyze symptoms with AI vision, and get personalized nutrition insights with Doc AI.">
+    <meta name="twitter:image" content="/og-image.jpg">
+
+    <!-- Dynamic Canonical & OpenGraph URL Resolution -->
+    <script>
+      (function () {
+        var currentUrl = window.location.origin + window.location.pathname;
+        var canonical = document.getElementById('canonical-link');
+        var ogUrl = document.getElementById('og-url-meta');
+        if (canonical) canonical.setAttribute('href', currentUrl);
+        if (ogUrl) ogUrl.setAttribute('content', currentUrl);
+      })();
+    </script>
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Doc AI",
+        "alternateName": "Doc AI – Nutrition & Health Intelligence",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "All",
+        "description": "Scan meals for instant calorie and macro tracking, analyze symptoms with AI vision, and get personalized nutrition insights with Doc AI.",
+        "featureList": [
+          "AI food photo calorie and macronutrient estimation",
+          "Clinical-educational symptom analysis and triage guidance",
+          "Real-time voice nutrition and health assistant",
+          "Daily calorie budget tracker and CSV history export"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <!-- PWA / Mobile Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Doc AI">
+    <meta name="theme-color" content="#16a34a" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#052e16" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Inter', 'sans-serif'] },
+            colors: {
+              brand: {
+                50: '#f0fdf4',
+                100: '#dcfce7',
+                200: '#bbf7d0',
+                300: '#86efac',
+                400: '#4ade80',
+                500: '#22c55e',
+                600: '#16a34a',
+                700: '#15803d',
+                800: '#166534',
+                900: '#14532d',
+                950: '#052e16',
+              },
+              primary: '#22c55e',
+              accent: '#00FF00',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.4s ease-out forwards',
+              'slide-up': 'slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'pulse-subtle': 'pulseSubtle 2s infinite ease-in-out',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+              slideUp: { '0%': { transform: 'translateY(12px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+              pulseSubtle: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0.8' } }
+            }
+          }
+        }
+      }
+    </script>
+    
+    <style>
+        :root {
+            --sat: env(safe-area-inset-top);
+            --sar: env(safe-area-inset-right);
+            --sab: env(safe-area-inset-bottom);
+            --sal: env(safe-area-inset-left);
+        }
+        * {
+            -webkit-tap-highlight-color: transparent;
+            outline: none;
+        }
+        html, body {
+            height: 100%;
+            overflow-x: hidden;
+            overscroll-behavior-y: none;
+            background-color: #f9fafb;
+        }
+        .dark html, .dark body {
+            background-color: #000000;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #111827;
+            padding-top: var(--sat);
+            padding-bottom: var(--sab);
+        }
+        .dark body { color: #f9fafb; }
+        
+        input, textarea { font-size: 16px !important; }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .dark .glass {
+            background: rgba(10, 15, 12, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Liquid Glass Theme Classes */
+        .liquid-glass {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+        .dark .liquid-glass {
+            background: rgba(13, 17, 14, 0.7);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .liquid-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(229, 231, 235, 0.8);
+            border-radius: 16px;
+            box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.04);
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .dark .liquid-card {
+            background: rgba(18, 24, 20, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 16px;
+            box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.4);
+        }
+
+        .cal-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(229, 231, 235, 0.9);
+            border-radius: 14px;
+        }
+        .dark .cal-card {
+            background: rgba(17, 23, 19, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+        }
+
+        .cal-button-primary {
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: #ffffff;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 14px 0 rgba(34, 197, 94, 0.35);
+        }
+        .dark .cal-button-primary {
+            background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+            color: #ffffff;
+            box-shadow: 0 4px 16px 0 rgba(34, 197, 94, 0.3);
+        }
+        .cal-button-primary:hover {
+            opacity: 0.95;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px 0 rgba(34, 197, 94, 0.45);
+        }
+        .cal-button-primary:active {
+            transform: scale(0.98);
+        }
+
+        .pb-safe {
+            padding-bottom: max(env(safe-area-inset-bottom), 1.5rem);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

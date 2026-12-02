@@ -1,0 +1,11 @@
+{
+  "name": "Cal AI - Nutrition & Health Intelligence",
+  "description": "A sophisticated AI-powered nutrition and health assistant. Track calories, analyze meals via photos, and get personalized health insights. Note: This is an educational tool and not a substitute for professional medical advice.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

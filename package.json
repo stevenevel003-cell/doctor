@@ -1,0 +1,37 @@
+{
+  "name": "cal-ai---nutrition-intelligence",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build && esbuild server.ts --bundle --platform=node --format=cjs --packages=external --sourcemap --outfile=dist-server/server.cjs",
+    "build:pages": "vite build",
+    "deploy:pages": "npm run build:pages && npx wrangler pages deploy dist",
+    "start": "node dist-server/server.cjs",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@types/ws": "^8.18.2",
+    "express": "^5.2.1",
+    "firebase": "^12.18.0",
+    "lucide-react": "^1.41.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "stripe": "^22.6.1",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.13",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile with personal goals and subscription state",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "isAnonymous": { "type": "boolean" },
+        "dailyCalorieTarget": { "type": "number" },
+        "targetProtein": { "type": "number" },
+        "targetCarbs": { "type": "number" },
+        "targetFat": { "type": "number" },
+        "subscription": {
+          "type": "object",
+          "properties": {
+            "isSubscribed": { "type": "boolean" },
+            "plan": { "type": "string" },
+            "billingProvider": { "type": "string" },
+            "trialStartedAt": { "type": "number" },
+            "expiresAt": { "type": "number" }
+          }
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid"]
+    },
+    "FoodLog": {
+      "title": "Food Log Entry",
+      "description": "Nutritional food item logged by the user with macros and micronutrients",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "calories": { "type": "number" },
+        "protein": { "type": "number" },
+        "carbs": { "type": "number" },
+        "fat": { "type": "number" },
+        "servingSize": { "type": "string" },
+        "confidenceScore": { "type": "number" },
+        "micronutrients": { "type": "object" },
+        "mealType": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "timestamp": { "type": "number" }
+      },
+      "required": ["id", "name", "calories", "protein", "carbs", "fat", "timestamp"]
+    },
+    "HealthReport": {
+      "title": "Health Scan Report",
+      "description": "Clinical and educational health report analyzed by AI",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "input": { "type": "string" },
+        "urgencyLevel": { "type": "string" },
+        "possibleConditions": { "type": "array" },
+        "howToAvoid": { "type": "string" },
+        "healthAdvice": { "type": "string" },
+        "nutritionalAdvice": { "type": "string" },
+        "whenToSeeDoctor": { "type": "string" },
+        "timestamp": { "type": "number" }
+      },
+      "required": ["id", "possibleConditions", "howToAvoid", "healthAdvice", "nutritionalAdvice", "whenToSeeDoctor", "timestamp"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User document storing settings, targets, and billing details"
+    },
+    "users/{userId}/food_logs/{logId}": {
+      "schema": "FoodLog",
+      "description": "Subcollection of food nutrition logs for the user"
+    },
+    "users/{userId}/health_reports/{reportId}": {
+      "schema": "HealthReport",
+      "description": "Subcollection of saved symptom/health reports"
+    }
+  }
+}
