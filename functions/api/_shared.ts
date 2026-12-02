@@ -46,7 +46,7 @@ export async function runHealthAnalysis(
   }
 
   const response = await ai.models.generateContent({
-    model: "gemini-4-hydrogen",
+    model: "gemini-2.5-flash",
     contents: { parts: contents },
     config: {
       systemInstruction: `You are Doc AI Clinical-Educational Health Intelligence. 
@@ -131,7 +131,7 @@ export async function runNutrientEstimation(
   }
 
   const response = await ai.models.generateContent({
-    model: "gemini-4-hydrogen",
+    model: "gemini-2.5-flash",
     contents: { parts: contents },
     config: {
       systemInstruction: `You are Doc AI premier visual nutrition engine. 

@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/estimate-nutrients",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/estimate-nutrients.ts:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/health",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/health.ts:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/health-analysis",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/health-analysis.ts:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/live",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/live.ts:onRequestGet"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}
